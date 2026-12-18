@@ -112,3 +112,17 @@ El código está comentado en español, paso a paso, para que cualquiera que est
 - No se conecta a internet. Solo abre tu navegador cuando haces clic en un link de una nota.
 - Para saber si ya está abierta usa una conexión interna de tu PC (`127.0.0.1`) que nunca sale a internet.
 - Todo se guarda en tu PC: las pestañas fijadas y la configuración en `%APPDATA%\Notas-adhesivas`, y las notas que guardas en archivos `.nota` donde tú elijas.
+
+## Cómo funciona
+
+### Crear una nota
+![Crear una nota](gifs/crear-nota.gif)
+
+### Cambiar el color
+![Cambiar el color](gifs/cambiar-color.gif)
+
+### Ocultar y mostrar las notas
+![Ocultar y mostrar las notas](gifs/ocultar-y-mostrar.gif)
+
+### Actualización automática
+![Actualización automática](gifs/actualizacion.gif)
