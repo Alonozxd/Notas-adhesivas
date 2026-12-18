@@ -116,13 +116,13 @@ El código está comentado en español, paso a paso, para que cualquiera que est
 ## Cómo funciona
 
 ### Crear una nota
-![Crear una nota](gifs/crear-nota.gif)
+![Crear una nota](gifts/crear-nota.gif)
 
 ### Cambiar el color
-![Cambiar el color](gifs/cambiar-color.gif)
+![Cambiar el color](gifts/cambiar-color.gif)
 
 ### Ocultar y mostrar las notas
-![Ocultar y mostrar las notas](gifs/ocultar-y-mostrar.gif)
+![Ocultar y mostrar las notas](gifts/ocultar-y-mostrar.gif)
 
 ### Actualización automática
-![Actualización automática](gifs/actualizacion.gif)
+![Actualización automática](gifts/actualizacion.gif)
